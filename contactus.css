@@ -4,12 +4,15 @@
             #8fbac8 40%,
             #6ca7bc 65%,
             #f0c27b 100%);
-    height: 90vh;
+
+    min-height: 100vh;
+    min-height: 100dvh;
 
     display: flex;
     justify-content: center;
     align-items: center;
 
+    padding: 40px 20px;
 }
 
 .contact-box {
@@ -102,47 +105,156 @@ textarea {
     }
 }
 
-/* MEDIA QUERIES */
-@media (max-width: 980px) {
+/* ===============================
+        LAPTOP (1200px)
+================================= */
+
+@media (max-width:1200px) {
+
+    .login-container {
+        padding: 40px;
+    }
+
     .contact-box {
-        flex-direction: column;
-        text-align: center;
-    }
-
-    .login-box {
-        max-width: 100%;
-    }
-
-    .login-box h1 {
-        font-size: larger;
+        gap: 40px;
+        padding: 40px;
     }
 
     .contact-img img {
-        max-width: 280px;
-    }
-}
-
-@media (max-width: 480px) {
-    .login-container {
-        height: auto;
-        padding: 40px 10px;
-    }
-
-    .contact-box {
-        padding: 20px;
+        width: 350px;
     }
 
     .login-box {
-        padding: 20px;
-        font-size: 1.2rem;
+        width: 100%;
+    }
+
+}
+
+
+/* ===============================
+          TABLET (992px)
+================================= */
+
+@media (max-width:992px) {
+
+    .login-container {
+        height: auto;
+        padding: 50px 25px;
+    }
+
+    .contact-box {
+        flex-direction: column;
+        gap: 40px;
+        text-align: center;
+        padding: 35px;
+    }
+
+    .contact-img {
+        order: 1;
+    }
+
+    .contact-img img {
+        width: 300px;
+        margin: auto;
+    }
+
+    .login-box {
+        order: 2;
+        width: 100%;
+        max-width: 600px;
+        margin: auto;
+    }
+
+    .login-box h1 {
+        font-size: 32px;
+    }
+
+}
+
+
+/* ===============================
+          MOBILE (768px)
+================================= */
+
+@media (max-width:768px) {
+
+    .login-container {
+        padding: 35px 20px;
+    }
+
+    .contact-box {
+        padding: 25px;
+        border-radius: 15px;
+    }
+
+    .contact-img img {
+        width: 240px;
+    }
+
+    .login-box {
+        width: 100%;
+    }
+
+    .login-box h1 {
+        font-size: 28px;
+    }
+
+    .login-box p {
+        font-size: 15px;
     }
 
     .login-box input,
     .login-box textarea {
-        font-size: 12px;
+
+        width: 100%;
+        padding: 12px;
+        font-size: 15px;
     }
 
     .login-box button {
+        width: 100%;
+        padding: 12px;
+        font-size: 16px;
+    }
+
+}
+
+
+/* ===============================
+        SMALL MOBILE (480px)
+================================= */
+
+@media (max-width:480px) {
+
+    .login-container {
+        padding: 25px 12px;
+    }
+
+    .contact-box {
+        padding: 18px;
+    }
+
+    .contact-img img {
+        width: 180px;
+    }
+
+    .login-box h1 {
+        font-size: 24px;
+    }
+
+    .login-box p {
         font-size: 14px;
     }
+
+    .login-box input,
+    .login-box textarea {
+        padding: 10px;
+        font-size: 14px;
+    }
+
+    .login-box button {
+        padding: 10px;
+        font-size: 15px;
+    }
+
 }
